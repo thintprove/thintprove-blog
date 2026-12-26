@@ -8,12 +8,14 @@ description: A Practical Guide to Property Selection, Legal Verification, Remote
 language: en-US
 authors:
   - 01a2b05d-407e-76a2-a8a9-5a4b8b4352b3
-tags: []
+tags:
+  - Abuja Real Estate
 status: published
 createdAt: '2026-12-26T03:17:25.394Z'
 publishedAt: '2026-12-26T03:20:58.044Z'
 slug: buying-property-in-abuja-from-abroad-a-guide-for-nigerians-in-the-diaspora
 redirects: []
+summary: Buying property in Abuja from abroad requires careful planning, proper document verification and reliable professional support. This guide explains how Nigerians in the diaspora can research locations, inspect properties remotely, understand payment procedures and manage their property purchases more confidently.
 extensions: {}
 ---
 # 
