@@ -13,6 +13,7 @@ tags:
 status: published
 createdAt: '2026-12-26T03:17:25.394Z'
 publishedAt: '2026-12-26T03:20:58.044Z'
+updatedAt: '2026-12-26T03:24:16.728Z'
 slug: buying-property-in-abuja-from-abroad-a-guide-for-nigerians-in-the-diaspora
 redirects: []
 summary: Buying property in Abuja from abroad requires careful planning, proper document verification and reliable professional support. This guide explains how Nigerians in the diaspora can research locations, inspect properties remotely, understand payment procedures and manage their property purchases more confidently.
