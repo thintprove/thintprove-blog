@@ -1,0 +1,74 @@
+{
+  "schemaId": "urn:gala:schema:lock:2.0.0",
+  "schemaVersion": "2.0.0",
+  "repositorySchemaVersion": "3.8.0",
+  "resolvedAt": "2026-10-21T00:00:00.000Z",
+  "resolver": {
+    "package": "@rathnasgala2/publish-action",
+    "version": "0.1.0",
+    "integrity": "sha256:400b256f8df9b996a0661998a36dece10bcf5ebae5f4a3f30e49658ff884014e",
+    "registry": "https://local-development.invalid/rathnasgala2/"
+  },
+  "schemas": {
+    "package": "@rathnasgala2/schemas",
+    "version": "3.72.0",
+    "integrity": "sha256:112bfd7d8bbc27301d5b0130ce86305be94fe78f3f1192d74bbe467bfa66d1f2",
+    "registry": "https://registry.npmjs.org/",
+    "contractVersion": "3.0.0",
+    "compatibleWith": "^3.0.0"
+  },
+  "template": {
+    "package": "@rathnasgala2/template",
+    "version": "4.33.4",
+    "integrity": "sha256:cc7200221c48d79dcf0850546042cd3a23727d87ba33866adc9fd969dd4be924",
+    "registry": "https://registry.npmjs.org/",
+    "contractVersion": "4.1.0",
+    "compatibleWith": "^4.0.0",
+    "templateModules": []
+  },
+  "theme": {
+    "package": "@rathnasgala2/theme-default",
+    "version": "4.2.1",
+    "integrity": "sha256:ea1f69574ca58ab201ccb2498536ebdaa7f09b5e98e6d8c064a0326e3ec71a22",
+    "registry": "https://registry.npmjs.org/",
+    "contractVersion": "4.1.0",
+    "compatibleWith": "^4.0.0"
+  },
+  "publisher": [
+    {
+      "package": "@rathnasgala2/publish-action",
+      "version": "0.1.0",
+      "integrity": "sha256:400b256f8df9b996a0661998a36dece10bcf5ebae5f4a3f30e49658ff884014e",
+      "registry": "https://local-development.invalid/rathnasgala2/",
+      "contractVersion": "2.0.0",
+      "compatibleWith": "^2.0.0"
+    },
+    {
+      "package": "@rathnasgala2/publish-kernel",
+      "version": "0.1.1",
+      "integrity": "sha256:8725560089293d0e58069eda3636e4ddc5ad1e4a66aba27b76325cc470bcff1a",
+      "registry": "https://local-development.invalid/rathnasgala2/",
+      "contractVersion": "2.0.0",
+      "compatibleWith": "^2.0.0"
+    },
+    {
+      "package": "@rathnasgala2/adapter-protocol",
+      "version": "0.2.1",
+      "integrity": "sha256:adb7e590d3db457c5fa559f2a91e4f52c69d35e2068e6ec0fbbe05b14e669995",
+      "registry": "https://local-development.invalid/rathnasgala2/",
+      "contractVersion": "2.0.0",
+      "compatibleWith": "^2.0.0"
+    },
+    {
+      "package": "@rathnasgala2/adapter-github-pages",
+      "version": "0.1.4",
+      "integrity": "sha256:5021c7efd4b3f6e40588e7ab7e7d5af6ad080efa03f14f53044112107a89bb15",
+      "registry": "https://registry.npmjs.org/",
+      "contractVersion": "2.0.0",
+      "compatibleWith": "^2.0.0"
+    }
+  ],
+  "dependencies": [],
+  "dependencyDag": [],
+  "lockDigest": "sha256:acf2f0ead4458cf77ef8c19ed9d4c792a4620fbedb89a3b8bcdc6fc8054e504b"
+}
